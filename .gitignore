@@ -1,0 +1,15 @@
+# Never commit secrets
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Claude state
+access.json
+approved/
+inbox/
